@@ -18,7 +18,7 @@ android {
 
   defaultConfig {
     applicationId = "com.ab.editor"
-    minSdk = 29
+    minSdk = 28
     targetSdk = 37
     versionCode = 1
     versionName = "1.0"
@@ -26,7 +26,8 @@ android {
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
     ndk {
-      abiFilters += listOf("arm64-v8a")
+      // Package both 64-bit and 32-bit ARM devices.
+      abiFilters += listOf("arm64-v8a", "armeabi-v7a")
     }
 
     buildConfigField("boolean", "HAS_NATIVE_ESRGAN", hasNcnnSdk.toString())
@@ -36,7 +37,7 @@ android {
         cmake {
           cppFlags += listOf("-std=c++17", "-O3", "-fexceptions", "-frtti")
           arguments += listOf(
-            "-Dncnn_DIR=${ncnnCmakeDir.absolutePath}",
+            // CMakeLists.txt selects the matching NCNN package using ANDROID_ABI.
             "-DANDROID_STL=c++_static",
             "-DANDROID_PLATFORM=android-29"
           )
