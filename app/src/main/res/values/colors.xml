@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ab_bg">#FF0B0B0F</color>
+    <color name="ab_surface">#FF17171F</color>
+    <color name="ab_surface_high">#FF21212D</color>
+    <color name="ab_cyan">#FF2EC4F5</color>
+    <color name="ab_cyan_bright">#FF6BE0FF</color>
+    <color name="ab_cyan_deep">#FF0D8AB8</color>
+    <color name="ab_text_primary">#FFFFFFFF</color>
+    <color name="ab_text_secondary">#FFA1A6B8</color>
+    <color name="ab_error">#FFFF5C75</color>
+</resources>

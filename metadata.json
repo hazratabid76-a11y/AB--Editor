@@ -1,0 +1,6 @@
+{
+  "name": "AB Editor",
+  "description": "Free offline HDR video enhancement app powered by Hazrat Technology",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

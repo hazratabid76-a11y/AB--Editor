@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AB Editor</string>
+    <string name="brand_powered_by">Powered by Hazrat Technology</string>
+    <string name="brand_footer">AB Editor v1.0 - Powered by Hazrat Technology</string>
+    <string name="select_video">Select Video</string>
+    <string name="home_tagline">Turn soft or ordinary videos into crisp, cinematic HDR right on your phone.</string>
+    <string name="home_feature_hdr_title">Fast HDR</string>
+    <string name="home_feature_hdr_desc">Real-time GPU sharpening, local contrast, deep color and skin-safe highlights.</string>
+    <string name="home_feature_ai_title">AI Ultra 4x</string>
+    <string name="home_feature_ai_desc">On-device Real-ESRGAN detail reconstruction via ncnn Vulkan with original audio.</string>
+    <string name="home_privacy_badge">100% Free  •  Offline  •  No Watermark</string>
+    <string name="mode_fast_hdr">Fast HDR</string>
+    <string name="mode_ai_ultra">AI Ultra</string>
+    <string name="btn_export">Export</string>
+    <string name="btn_export_video">Export Video</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_back_editor">Back to Editor</string>
+    <string name="btn_edit_another">Edit Another Video</string>
+    <string name="btn_ai_test_frame">AI Test Frame</string>
+    <string name="btn_make_hq_video">Make HQ Video</string>
+    <string name="about_title">About AB Editor</string>
+    <string name="before_label">BEFORE</string>
+    <string name="after_label">AFTER</string>
+    <string name="cd_app_logo">AB Editor Logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_about">About AB Editor</string>
+    <string name="cd_play">Play video</string>
+    <string name="cd_pause">Pause video</string>
+    <string name="cd_add_text">Add text layer</string>
+    <string name="cd_add_logo">Add logo image</string>
+    <string name="cd_delete_layer">Delete selected layer</string>
+    <string name="cd_split_handle">Drag to compare before and after</string>
+</resources>
